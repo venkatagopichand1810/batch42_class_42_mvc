@@ -1,0 +1,8 @@
+db configuration
+Model -> we are going to create the schema
+controller -> will be created based on the model 
+routes -> routes of the api 
+app.js -> connection + routes + contorller + listen port
+
+based on the model controller will be created -> we are going to create route -> 
+app.js
